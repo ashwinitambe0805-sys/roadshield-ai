@@ -1,0 +1,6 @@
+{
+  "name": "RoadShield AI",
+  "description": "Intelligent road safety monitoring system for pedestrian and vehicle detection, object tracking, collision risk analysis, helmet compliance, road hazards, school zone safety, and real-time dashboard alerts.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
